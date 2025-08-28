@@ -1,0 +1,14 @@
+Tetris-sandcastle game
+
+TODO
+
+Generate the pieces with random natures and positions
+Move the user-controlled part: translation, rotation
+Specify the rules for sandfall - pressure, viscosity
+Detect a full row
+Some parts are made of water, others may sink or float
+
+DONE
+
+Data structure
+Simple sandfall algorithm
